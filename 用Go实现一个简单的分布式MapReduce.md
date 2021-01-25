@@ -4,7 +4,7 @@
 # 二、MapReduce
 MapReduce是Google提出的一种适用于大规模数据的分布式计算框架。\
 **Paper link**： https://research.google/pubs/pub62/ 
-
+![](https://github.com/SpikerYang/Distributed-MapReduce/blob/master/src/%E6%88%AA%E5%B1%8F2021-01-24%20%E4%B8%8B%E5%8D%886.16.43.png?raw=true)
 # 三、lab1的要求
 Master可以实现任务分发 \
 Worker需要实现通过rpc从Master获取任务，执行任务，再反馈任务结果给Master \
